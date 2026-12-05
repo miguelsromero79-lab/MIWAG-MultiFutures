@@ -1,5 +1,5 @@
 **Program objective**
-The MIWAG model generates economic results for the MultiFutures project. The
+The MIWAG-MultiFutures model generates economic results for the MultiFutures project. The
 Python AUT/Reference workflow is implemented. Historical validation found that
 the requested REMES and Beyond GDP files matched Julia outputs exactly as parsed;
 the original Julia code, notebook and validation files are no longer included.
