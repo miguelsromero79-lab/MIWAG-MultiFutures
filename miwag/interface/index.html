@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="miwag-token" content="__TOKEN__">
+<title>MIWAG-MultiFutures · Model workspace</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer>
+</script>
+</head>
+<body>
+<main>
+<div class="intro">
+<div>
+<p class="eyebrow">MULTIFUTURES / ECONOMIC MODEL</p>
+<h1>MIWAG-MultiFutures</h1>
+<p>MIWAG stands for Modelling Inequality Within and Across Generations.</p>
+<p>Run Austria’s Reference scenario and explore its economic and wellbeing outcomes.</p>
+<div class="scope">
+<strong>AUT</strong>
+<span>Austria · Reference</span>
+</div>
+</div>
+<a class="iiasa-brand" href="https://iiasa.ac.at/" target="_blank" rel="noopener noreferrer"><img src="/iiasa.png" alt="IIASA — International Institute for Applied Systems Analysis" width="888" height="249"></a>
+</div>
+<div class="workspace">
+<aside>
+<section class="panel">
+<p class="eyebrow">01 / EXECUTE</p>
+<form id="run-form">
+<button id="run" type="submit">Run AUT / Reference <span>↗</span></button>
+</form>
+</section>
+
+<section class="panel status">
+<div class="section-head">
+<h2>Run status</h2>
+<span id="badge" class="badge">Ready</span>
+</div>
+<p id="message" role="status" aria-live="polite">Ready to run the model.</p>
+<p id="folder" class="note">
+</p>
+<details id="trace">
+<summary>Iteration history</summary>
+<div class="scroll">
+<button id="history-close" type="button" aria-label="Close iteration history table">Close ×</button>
+<div id="metrics" class="metrics">
+<div>
+<small>FEEDBACK PASSES</small>
+<strong id="passes">—</strong>
+</div>
+<div>
+<small>COMBINED ERROR</small>
+<strong id="error">—</strong>
+</div>
+<div>
+<small>TOLERANCE</small>
+<strong id="tolerance">—</strong>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Pass</th>
+<th>Tax error</th>
+<th>Consumption error</th>
+<th>Combined</th>
+</tr>
+</thead>
+<tbody id="history">
+</tbody>
+</table>
+</div>
+</details>
+</section>
+<section class="panel">
+<p class="eyebrow">03 / EXPORT</p>
+<h2>Download model outputs</h2>
+<p id="download-hint" class="note">Available after a converged run.</p>
+<div id="downloads" class="downloads">
+</div>
+</section>
+</aside>
+<div class="content">
+<section class="panel explore">
+<div class="section-head">
+<div>
+<p class="eyebrow">02 / EXPLORE</p>
+<h2>Results over time</h2>
+</div>
+<span class="badge muted">2010–2060</span>
+</div>
+<div class="result-tabs" role="tablist" aria-label="Result family">
+<button id="tab-remes" type="button" role="tab" aria-selected="true" aria-controls="result-panel" data-group="remes">Economic variables</button>
+<button id="tab-emissions" type="button" role="tab" aria-selected="false" aria-controls="result-panel" data-group="emissions" tabindex="-1">Emissions</button>
+<button id="tab-indicators" type="button" role="tab" aria-selected="false" aria-controls="result-panel" data-group="indicators" tabindex="-1">Indicators</button>
+<button id="tab-population" type="button" role="tab" aria-selected="false" aria-controls="result-panel" data-group="population" tabindex="-1">Population</button>
+<button id="tab-sources" type="button" role="tab" aria-selected="false" aria-controls="sources-panel" data-group="sources" tabindex="-1">Sources and Credits</button>
+</div>
+<div id="empty" class="empty">
+<div class="empty-symbol">↗</div>
+<h3>Your results start here.</h3>
+<p>Run the model to explore indicators, compare years, and download outputs.</p>
+</div>
+<div id="results" hidden>
+<div id="result-panel" role="tabpanel" aria-labelledby="tab-remes">
+<div class="selectors">
+<div>
+<label id="series-label" for="series">Variable</label>
+<select id="series">
+</select>
+</div>
+<div id="right-control" hidden>
+<label for="right-view">Dimension break-down</label>
+<select id="right-view"></select>
+</div>
+</div>
+<p id="breakdown-note" class="note" hidden></p>
+<p id="population-note" class="note" hidden>Population by employment, age and education. Education shows ages 0–20 in grey and ages 21+ by attainment. Each plot sums to total population.</p>
+<h3 id="chart-title">
+</h3>
+<div id="chart-panels" class="chart-panels">
+<div class="chart-panel">
+<svg id="chart" viewBox="0 0 700 260" role="img" aria-labelledby="chart-title chart-axis"></svg>
+</div>
+<div id="relative-panel" class="chart-panel" hidden>
+<div id="pie-controls" hidden>
+<label for="pie-year">Year: <output id="pie-year-label" for="pie-year">2015</output></label>
+<input id="pie-year" type="range" min="2015" max="2060" step="5" value="2015" aria-label="Household consumption year">
+<label for="pie-product">Highlight product</label>
+<select id="pie-product"></select>
+</div>
+<div id="right-legend" class="right-legend"></div>
+<svg id="chart-relative" viewBox="0 0 700 260" role="img" aria-labelledby="chart-title chart-relative-axis"></svg>
+</div>
+<div id="education-panel" class="chart-panel" hidden>
+<svg id="chart-education" viewBox="0 0 700 260" role="img" aria-labelledby="chart-title chart-education-axis"></svg>
+</div>
+</div>
+<details id="values-panel">
+<summary>View values</summary>
+<div class="scroll">
+<button id="values-close" type="button" aria-label="Close values table">Close ×</button>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Value</th>
+<th id="relative-header" hidden>% of GDP</th>
+</tr>
+</thead>
+<tbody id="values">
+</tbody>
+</table>
+</div>
+</details>
+</div>
+</div>
+<div id="sources-panel" class="sources-panel" role="tabpanel" aria-labelledby="tab-sources" hidden>
+<h3>Model and project</h3>
+<p><strong>MIWAG-MultiFutures</strong> — Modelling Inequality Within and Across Generations, developed for the MultiFutures project. This workspace runs the Austria / Reference configuration.</p>
+<h3>Authors</h3>
+<p>Michael Kuhn, Miguel Sánchez-Romero, Ibrahim Tahri, Vu Hadieu (Kimi)</p>
+<h3>Funding and acknowledgements</h3>
+<p>This project has received funding from the European Union’s Horizon Europe research and innovation programme under grant agreement No. 101137713.</p>
+<p>Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union (Research Executive Agency). Neither the European Union nor the granting authority can be held responsible for them.</p>
+<p><a href="https://multifutures.eu/" target="_blank" rel="noopener noreferrer">MultiFutures project website</a> · <a href="https://cordis.europa.eu/project/id/101137713" target="_blank" rel="noopener noreferrer">CORDIS project record</a></p>
+<h3>Data sources</h3>
+<ul>
+<li><strong>MultiFutures prepared datasets:</strong> demographic and economic profiles, household preferences and transport parameters.</li>
+<li><strong><a href="https://dataexplorer.wittgensteincentre.org/wcde-v3/" target="_blank" rel="noopener noreferrer">Wittgenstein Centre Explorer for Global Human Capital (v3)</a></strong></li>
+<li><strong><a href="https://ec.europa.eu/eurostat/web/population-demography/population-projections/database" target="_blank" rel="noopener noreferrer">EUROSTAT population projections</a></strong></li>
+<li><strong><a href="https://ec.europa.eu/eurostat/web/lfs/database" target="_blank" rel="noopener noreferrer">Eurostat Labour Force Survey (EU-LFS)</a></strong></li>
+<li><strong><a href="https://economy-finance.ec.europa.eu/publications/2024-ageing-report-economic-and-budgetary-projections-eu-member-states-2022-2070_en" target="_blank" rel="noopener noreferrer">Ageing Report 2024</a></strong></li>
+<li><strong>REMES:</strong> GDP calibration, consumption, prices, output, carbon emissions and PM2.5 exchange data.</li>
+<li><strong><a href="https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.CTP.TPS&amp;df%5Bds%5D=DisseminateFinalDMZ&amp;df%5Bid%5D=DSD_TAX_WAGES_COMP%40DF_TW_COMP" target="_blank" rel="noopener noreferrer">OECD:</a></strong> wage-tax data used to prepare labor-tax profiles.</li>
+<li><strong><a href="https://globalcarbonbudget.org/datahub/" target="_blank" rel="noopener noreferrer">Global Carbon Budget:</a></strong> historical national fossil-carbon emissions.</li>
+<li><strong><a href="https://edgar.jrc.ec.europa.eu/dataset_ap81" target="_blank" rel="noopener noreferrer">EDGAR v8.1:</a></strong> historical PM2.5 emissions.</li>
+<li><strong><a href="https://www.eea.europa.eu/en/datahub/datahubitem-view/f735fb1c-895d-4ea4-9dd7-fc7fdff6fbc8" target="_blank" rel="noopener noreferrer">Burden of Disease of Air Pollution:</a></strong> 2010 PM2.5 concentration baseline.</li>
+</ul>
+<p class="note">Source details are documented in docs/inputs.md. Complete dataset citations remain to be confirmed.</p>
+</div>
+</section>
+
+</div>
+</div>
+<footer>
+<div class="funding-logos">
+<a href="https://multifutures.eu/" target="_blank" rel="noopener noreferrer"><img class="project-logo" src="/multifutures.svg" alt="MultiFutures" width="300" height="38"></a>
+<a href="https://cordis.europa.eu/project/id/101137713" target="_blank" rel="noopener noreferrer"><img class="eu-logo" src="/eu-funded.png" alt="Funded by the European Union" width="225" height="50"></a>
+</div>
+<span>MIWAG-MultiFutures · AUT / Reference · Local execution</span>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miwag"
+version = "0.1.0"
+description = "MultiFutures MIWAG model: Julia-to-Python conversion in progress"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "openpyxl", "scipy"]
+
+[project.scripts]
+miwag = "miwag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["miwag*"]
+
+[tool.setuptools.package-data]
+"miwag.shared" = ["*.R"]
+"miwag.interface" = ["*.html", "*.js", "*.css", "*.png", "*.svg"]

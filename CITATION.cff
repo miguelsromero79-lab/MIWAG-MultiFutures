@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "MIWAG-MultiFutures"
+authors:
+  - family-names: Sánchez-Romero
+    given-names: Miguel
+    affiliation: International Institute for Applied Systems Analysis
+  - family-names: Tahri
+    given-names: Ibrahim
+    affiliation: International Institute for Applied Systems Analysis
+  - family-names: Vu
+    given-names: Kimi
+    affiliation: International Institute for Applied Systems Analysis
+  - family-names: Kuhn
+    given-names: Michael
+    affiliation: International Institute for Applied Systems Analysis
+version: 0.1.0

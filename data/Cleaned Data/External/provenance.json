@@ -1,0 +1,106 @@
+{
+  "extraction_time_utc": "2026-11-29T11:03:05.150806+00:00",
+  "original_download_dates": "Not recorded, except EEA retrieval date in local script: 2026-10-17",
+  "scope": "Current AUT/Reference grid: ages 0-100, years 1961-2150, cohorts 1861-2150",
+  "script_sha256": "723fea375275d0fe8c3f0b895f7e510bd4d1c4cae2c72a3b623d8efa3ad067f6",
+  "pandas_version": "3.1.1",
+  "legal_notice": "../../../DATA_LICENSES.md",
+  "files": [
+    {
+      "file": "oecd_tax_wages_AUT.csv",
+      "rows": 30,
+      "columns": [
+        "REF_AREA",
+        "INCOME_PRINCIPAL",
+        "TIME_PERIOD",
+        "OBS_VALUE"
+      ],
+      "unit": "OBS_VALUE: percentage of labour costs (average tax wedge)",
+      "source_file": "Raw Data/OECD Taxes/OECD_TAX_WAGES.csv",
+      "source_sha256": "32caf558ab47669bb144fee9a14245e57da34c3a9014af7c1b62241342d1939e",
+      "sha256": "b416b4dc24158332c64a61b1eabe6356728c3daed6dd0d1c35ab6649fe5ef363",
+      "selection": "AUT; all supplied 2015-2024 observations at AW67/AW100/AW167; original row order and value strings"
+    },
+    {
+      "file": "gcb_co2_AUT.csv",
+      "rows": 150,
+      "columns": [
+        "year",
+        "iso3",
+        "million_tonnes_CO2"
+      ],
+      "unit": "million_tonnes_CO2: million tonnes CO2/year",
+      "source_file": "Raw Data/Global Carbon Budget/national_fossil_carbon_territorial_emissions_1850_2023.csv",
+      "source_sha256": "10219d9457ee9cd2b23ad8e6efc24e4275f41befb0092930d679be453da499da",
+      "sha256": "b415caf236004b61944b1aa9202832f880420334ce22f1dc73e32a7c29ec5d8a",
+      "selection": "AUT; 1861-2010, including earliest cohort year and 2010 calibration baseline; no rescaling"
+    },
+    {
+      "file": "edgar_pm25_AUT.csv",
+      "rows": 1,
+      "columns": [
+        "Country_code_A3",
+        "Y_1970",
+        "Y_1971",
+        "Y_1972",
+        "Y_1973",
+        "Y_1974",
+        "Y_1975",
+        "Y_1976",
+        "Y_1977",
+        "Y_1978",
+        "Y_1979",
+        "Y_1980",
+        "Y_1981",
+        "Y_1982",
+        "Y_1983",
+        "Y_1984",
+        "Y_1985",
+        "Y_1986",
+        "Y_1987",
+        "Y_1988",
+        "Y_1989",
+        "Y_1990",
+        "Y_1991",
+        "Y_1992",
+        "Y_1993",
+        "Y_1994",
+        "Y_1995",
+        "Y_1996",
+        "Y_1997",
+        "Y_1998",
+        "Y_1999",
+        "Y_2000",
+        "Y_2001",
+        "Y_2002",
+        "Y_2003",
+        "Y_2004",
+        "Y_2005",
+        "Y_2006",
+        "Y_2007",
+        "Y_2008",
+        "Y_2009",
+        "Y_2010"
+      ],
+      "unit": "Y_1970..Y_2010: Gg PM2.5/year (equivalent to kt/year)",
+      "source_file": "Raw Data/Global Air Pollutant Emissions EDGAR v8.1/EDGAR_PM25_1970_2022.xlsx",
+      "source_sha256": "5ceac898d9a9ede42502617476134aa5d7d01a57cef2a4b35dbd254169ea931d",
+      "sha256": "66646156c1b6d8a47c66892fc3db74452a97a978d4428a73faa4fa3271e23663",
+      "selection": "TOTALS BY COUNTRY sheet; header row 10; AUT; Y_1970 through Y_2010; original wide layout; no unit conversion"
+    },
+    {
+      "file": "eea_pm25_concentration_AUT.csv",
+      "rows": 1,
+      "columns": [
+        "country_code",
+        "year",
+        "PM25_2010_ug_m3"
+      ],
+      "unit": "PM25_2010_ug_m3: micrograms per cubic metre",
+      "source_file": "Raw Data/Burden of Disease of Air Pollution/concentration_2010_and_coefficients.csv",
+      "source_sha256": "d500fe70d5167b84c1f0638ce3233a984134e555ca5d397ce3aebc5992860db4",
+      "sha256": "e5b26ebe134386542dd949c301620da02552ec77870e359d2952469ab53abc63",
+      "selection": "AUT; 2010; only PM2.5 concentration; omit other pollutants and fitted coefficients; no unit conversion"
+    }
+  ]
+}
