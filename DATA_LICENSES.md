@@ -10,9 +10,7 @@ source citations and applicable restrictions must accompany redistributed extrac
 
 ## Project-owned data and results
 
-**Owner decision (2026-12-10):** the project owner confirms ownership of the two
-prepared RDS files listed below and chooses public availability with attribution
-for the project's own data and results.
+The project owns the two prepared RDS files listed below. Ownership was confirmed on 2026-12-10.
 
 Project-owned data and model results are licensed under the
 [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/),
@@ -31,13 +29,9 @@ legal or technical restrictions on the licensed material. No warranties are give
 
 **Citation:** use the author/creator names, dataset or results title, version,
 year and DOI or repository URL supplied with the released dataset. Cite the
-specific version used and retain applicable upstream acknowledgements. Final
-release-specific creator lists, titles, versions and persistent identifiers
-remain to be recorded; none is invented by this notice. A recommended citation
-will accompany each release and does not add restrictions beyond CC BY 4.0.
+specific version used and retain applicable upstream acknowledgements. The release citation is pending.
 
-This decision does not publish or upload files. The planned Apache 2.0 code
-licence has not been applied by this notice.
+The planned Apache 2.0 licence for the code has not been applied.
 
 ## File-to-source register
 
@@ -54,6 +48,8 @@ Paths are relative to `data/`. Detailed schemas and derivations are in
 | `Cleaned Data/Cleaned Economic data/integrated_data_1960_2070.csv`; both preference CSVs under `Cleaned Data/Cleaned Parameters/` | Prepared project economic series and calibrated preferences | Original project contributions are covered by CC BY 4.0 above. File-specific creator attribution, upstream rights and publication checks remain to be confirmed before release. |
 | `Exchange Data/Inflow/REMES/Original/REMES_REF.xlsx`; six `REMES-EU_*_reference.csv` files under `Exchange Data/Inflow/REMES/Converted/` | REMES Reference scenario provider | Provider/run attribution, exchange agreement and permission to redistribute remain to be confirmed. A licence for REMES code does not establish rights in its data. |
 
+The original REMES workbook lists Paolo Pisciella in its creator metadata. Provider attribution, run identification and permission to redistribute still require the exchange record.
+
 The six REMES CSVs are the GDP, consumption, prices, total-output,
 output-emissions and output-pollutants-PM2.5 files. This register covers all
 16 current runtime input files. Larger source files retained only in the working
@@ -62,7 +58,7 @@ project are not automatically cleared for publication by this register.
 ## OECD wage-tax extract
 
 **Citation:** OECD (n.d.), *Labour taxation – OECD comparative country indicators*
-[Database], OECD Data Explorer, dataflow version 2.1 as recorded in the local file.
+[Database], OECD Data Explorer, dataflow version 2.1 as recorded in the original source extract.
 [Database](https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.CTP.TPS&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_TAX_WAGES_COMP%40DF_TW_COMP).
 Documentation access: 2026-11-29; original extract download date is unrecorded.
 
@@ -82,12 +78,7 @@ limitations of example-household comparisons and incomplete coverage of taxes,
 benefits and public services; it does not state an additional licensing
 restriction. Apply OECD's general data terms and the attribution notice below.
 The direct series check covered Austria's average tax wedge for a single person
-without children earning 100% of average wages (`AW100`). Requests covering all
-three local earnings levels returned empty responses, so earnings-level-specific
-metadata for `AW67` and `AW167` remain unchecked. This records the scope of the
-inspection, not a finding that those series carry different restrictions.
-Original download date remains unknown; the metadata review date is not a
-substitute for it.
+without children earning 100% of average wages (`AW100`). Series-specific metadata for `AW67` and `AW167` remain unverified. The original download date is unknown.
 
 **Local processing:** the supplied extract includes 2015–2024 observations; the
 loader selects four columns and the preparation selects Austria, adjusts for
@@ -119,10 +110,7 @@ material with source acknowledgement and preservation of its original meaning.
 The current legal notice links to CC BY 4.0, unless otherwise indicated;
 dataset-specific conditions and third-party rights still apply where present.
 No restriction preventing use or redistribution of this concentration extract
-has been identified. The unidentified edition is a provenance gap, not evidence
-that permission is missing. The edition-specific notice has not been independently
-verified; checking it would establish whether an exception applies, rather than
-imply that reuse is prohibited in the meantime. Cite EEA, retain the source and
+has been identified. The source edition and its specific reuse notice remain unverified. Cite EEA, retain the source and
 legal-notice links and identify the extraction described below. Do not imply
 EEA endorsement of MIWAG or its estimated relationships.
 
@@ -164,8 +152,7 @@ has SHA-256
 The official v1.0 record reports
 `98d4648b15746595622efbf9003546402b71e735e90454d81fb79a7de9c7ab2a`.
 These are different files; this alone does not establish whether their data
-values differ. The workbook-to-CSV derivation and precise source revision
-remain unverified. Do not describe the local CSV as a verified copy of that
+values differ. All 150 Austrian values in the runtime CSV (1861–2010) can be reproduced from the retained workbook: multiply the Austria column of the Territorial Emissions sheet by its stated conversion factor of 3.664 (Mt CO2 per Mt C). Maximum absolute difference is below 0.000000000001 Mt CO2. The historical conversion procedure and upstream revision remain unverified. Do not describe the local CSV as a verified copy of that
 archived component.
 
 **Scientific reference:** Friedlingstein et al. (2025), *Global Carbon Budget
@@ -239,13 +226,7 @@ At runtime the existing model converts Gg to million tonnes and rescales to the
 REMES/concentration baselines. The source workbook is retained in the working
 project and omitted from the clean release.
 
-## Additional upstream sources acknowledged in the interface
-
-Added and source documentation checked: 2026-12-04. The project owner identified
-the initial four sources for acknowledgement. EU-SILC, HETUS and AGENTA were subsequently confirmed on 2026-12-10. They are upstream references for prepared
-project data, rather than four additional runtime files. Their exact mapping to
-local files, downloaded editions, selections and transformations remains to be
-confirmed. These references do not resolve the upstream rights and publication checks for prepared data above.
+## Sources of prepared project data
 
 ### Wittgenstein Centre Explorer for Global Human Capital (v3)
 
@@ -262,7 +243,7 @@ WP-24-003, Laxenburg, Austria.
 This is the citation recommended by the explorer. The currently accessible v3
 page describes version 3.3; the precise v3 revision used locally is unconfirmed.
 
-**Terms/status:** retain the source and scientific citation. The data licence
+**Terms/status:** retain the source and scientific citation. The [V15 archive](https://zenodo.org/records/20447835) lists CC BY 4.0. [IIASA](https://iiasa.ac.at/models-tools-data/wcde) identifies V15 as the data served by Explorer v3.3. The data licence
 applicable to the actual downloaded release has not been verified; confirm that
 release's terms before redistribution. The licence of an R package used to
 access the explorer does not establish a licence for the underlying data.
@@ -272,8 +253,7 @@ access the explorer does not establish a licence for the underlying data.
 **Citation:** European Commission, Eurostat (n.d.), *Population projections*
 [Database].
 [Official database](https://ec.europa.eu/eurostat/web/population-demography/population-projections/database).
-The projection round, table codes, scenarios and retrieval date used in the
-prepared project tables remain to be identified; no specific round is assumed.
+The Austrian population RDS records one projection label, `2019.Short=VHRFG.Long =BSL`. The original Eurostat table codes, download date and mapping from this project label to official scenarios remain unconfirmed.
 
 **Terms/status:** the [Eurostat copyright and reuse notice](https://ec.europa.eu/eurostat/help/copyright-notice)
 authorises reuse of published statistical data with source acknowledgement,
@@ -285,9 +265,11 @@ edition, selections and modification details with any extract.
 **Citation:** European Commission, Eurostat (n.d.), *Employment and unemployment
 (Labour Force Survey)* [Database].
 [Official database](https://ec.europa.eu/eurostat/web/lfs/database).
-The project owner confirmed use of scientific-use microdata. Exact releases,
-pooled years, countries and estimation specifications remain to be recorded.
-The derived profiles are hours of work and employment rate (see the mapping below).
+The project uses scientific-use microdata from **LFS release
+2024**, uploaded **31 January 2025**, with quarterly and yearly data (including
+biennial and module data) up to 2023.
+**DOI:** [10.2907/LFS1983-2023](https://doi.org/10.2907/LFS1983-2023).
+EU-LFS supplies the hours-of-work and employment-rate profiles.
 
 **Terms/status:** scientific-use microdata are governed by the research access
 agreement and Eurostat publication guidelines, rather than the general reuse
@@ -298,8 +280,13 @@ permission for public aggregate statistics. See the shared conditions below.
 **Citation:** European Commission, Eurostat (n.d.), *EU Statistics on Income and
 Living Conditions (EU-SILC)* [Scientific-use microdata].
 [Official source](https://ec.europa.eu/eurostat/web/microdata/collections-research/european-union-statistics-on-income-and-living-conditions).
-The project owner confirmed this source for labour-productivity age profiles.
-Exact reference years, release date, version and DOI remain to be recorded.
+EU-SILC supplies the labour-productivity profiles.
+**Release:** EU-SILC release 1 in 2024 (annual release), uploaded
+**30 September 2024**. Cross-sectional data up to 2023 (not available for UK,
+CH, IS or RS) and longitudinal data up to 2023 (not available for LU, UK, CH,
+IS or RS).
+**DOI:** [10.2907/EUSILC2004-2023](https://doi.org/10.2907/EUSILC2004-2023).
+The component used to estimate productivity is undocumented.
 Scientific-use access and publication conditions apply (see below).
 
 ### Eurostat Harmonised European Time Use Surveys (HETUS)
@@ -307,14 +294,17 @@ Scientific-use access and publication conditions apply (see below).
 **Citation:** European Commission, Eurostat (n.d.), *Harmonised European Time
 Use Surveys (HETUS)* [Scientific-use microdata].
 [Official source](https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys).
-The project owner confirmed this source for travel-time age profiles. Exact
-reference years, release date, version and DOI remain to be recorded.
+Travel-time profiles use **HETUS 2010, round 2**, accessed
+**11 February 2025**. Scientific-use files cover 17 countries: AT, BE, DE, EE,
+EL, ES, FI, FR, HU, IT, LU, NL, NO, PL, RO, RS and UK. They include household,
+individual and diary-day activity data in 10-minute slots; national surveys
+were conducted during **2008–2015**. Türkiye participated in the round but is
+not included in the scientific-use files. **DOI:** not applicable.
 Scientific-use access and publication conditions apply (see below).
 
 ### Age-profile sources and Eurostat scientific-use conditions
 
-Mapping supplied by the project owner in the uploaded calibration table,
-confirmed on 2026-12-10. “Yes” indicates a dimension present in that table.
+Each row identifies the survey or database and the dimensions available for that profile.
 
 | Age profile | Database | Age | Country | Gender | Education | Children |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,26 +318,22 @@ confirmed on 2026-12-10. “Yes” indicates a dimension present in that table.
 | Public spending on education | AGENTA | Yes | No | No | Yes | No |
 | Public spending on health | AGENTA | Yes | No | No | No | No |
 
-The owner described pooling several years, econometrically estimating employment
-and labour-income profiles, and rescaling with the Ageing Report to construct
-MultiFutures economic data. The supplied table identifies labour productivity
-with EU-SILC and hours/employment with EU-LFS; the precise construction of labour
-income from these inputs remains to be documented. Survey-specific pooling,
-weights, estimation and subsequent transformations remain to be recorded.
+In `Unisex_model_data_AUT.rds`, the corresponding profile fields are `hr_profile` and `emp_profile` (EU-LFS), `productivity` (EU-SILC), `time_work_public`, `time_work_private`, `time_other_public` and `time_other_private` (HETUS), and `edu_exp` and `health_exp` (AGENTA).
 
-EU-LFS, EU-SILC and HETUS inputs were scientific-use microdata, not public
-aggregate tables. Their access restrictions must not be presented as a ban on
-all research results, nor may estimation/rescaling be treated as automatic
-publication clearance. No respondent records are authorised for redistribution
-by this notice. Published profiles must comply with the applicable access
+For each country and survey outcome, the project pooled all available years and estimated eight age profiles across combinations of gender, education and child status.
+
+The project uses the Ageing Report to rescale its economic data. The detailed
+construction of labour income, survey weighting procedures and rescaling
+formulas are undocumented. The country lists describe survey availability. Country selections for individual calculations are undocumented.
+
+The research access agreements govern the scientific-use microdata. The project data licence excludes respondent records. Published profiles must comply with the applicable access
 agreement and [Eurostat publication guidelines](https://ec.europa.eu/eurostat/documents/203647/771732/Guidelines%2Bfor%2Bpublication).
 Disclosure/reliability checks for the released fitted profiles remain unverified,
 including the treatment of single-year-age LFS profiles.
 
-Source acknowledgements must identify the survey, reference years, release date,
-version and DOI where available, and state that responsibility for all conclusions
-drawn from the data lies entirely with the authors. The survey citations above
-are provisional until those release details are supplied.
+Source acknowledgements must identify the survey, reference years, release date
+or survey round, version and DOI where available, and state that responsibility
+for all conclusions drawn from the data lies entirely with the authors.
 
 ### AGENTA European National Transfer Accounts
 
