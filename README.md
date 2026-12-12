@@ -10,6 +10,8 @@ Open `http://127.0.0.1:8765` to run, restore, explore and download results.
 The code in this repository is licensed under the [Apache License 2.0](LICENSE).
 Third-party datasets are subject to their respective terms. See [data sources and licences](DATA_LICENSES.md) for attribution and reuse conditions.
 
+To cite the MIWAG repository, use its Zenodo DOI [10.5281/zenodo.25138100](https://doi.org/10.5281/zenodo.25138100).
+
 **Python quick start**
 
 Install Python >=3.11 and R on each computer. Ensure `Rscript` is on PATH

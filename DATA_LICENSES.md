@@ -29,7 +29,8 @@ legal or technical restrictions on the licensed material. No warranties are give
 
 **Citation:** use the author/creator names, dataset or results title, version,
 year and DOI or repository URL supplied with the released dataset. Cite the
-specific version used and retain applicable upstream acknowledgements. The release citation is pending.
+specific version used and retain applicable upstream acknowledgements.
+The MIWAG repository has the Zenodo DOI [10.5281/zenodo.25138100](https://doi.org/10.5281/zenodo.25138100).
 
 ## File-to-source register
 
