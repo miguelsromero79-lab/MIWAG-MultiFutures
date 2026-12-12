@@ -1,14 +1,13 @@
 **Program objective**
-The MIWAG-MultiFutures model generates economic results for the MultiFutures project. The
-Python AUT/Reference workflow is implemented. Historical validation found that
-the requested REMES and Beyond GDP files matched Julia outputs exactly as parsed;
-the original Julia code, notebook and validation files are no longer included.
-The `data/` folder contains the inputs needed to run the model.
+The MIWAG model generates economic results for the MultiFutures project. The
+Python workflow produces REMES and Beyond GDP outputs for Austria's Reference
+scenario. The original Julia code and notebook are available in the development
+archive. The `data/` folder contains the inputs required to run the model.
 
 A local browser interface is available with `miwag serve --data data --out output`.
 Open `http://127.0.0.1:8765` to run, restore, explore and download results.
-Remaining optional legacy features are not yet implemented. Sharing code or
-data must first be discussed with the project owner.
+See [data sources and licences](DATA_LICENSES.md) for data attribution and reuse terms.
+Contact the project owner about permission to redistribute the code.
 
 **Python quick start**
 
@@ -115,7 +114,8 @@ To run the model directly in the terminal instead, replace
 
 See [the quick-use guide](docs/quickstart.md) for saved-snapshot exports and output
 files, [the input catalogue](docs/inputs.md) for required datasets and provenance
-gaps, and [the model guide](docs/model.md) for equations and equilibrium.
+gaps, [the model guide](docs/model.md) for equations and equilibrium, and
+[the coverage audit](docs/coverage.md) for remaining Julia utilities.
 
 The demographic database contains the following information
 
@@ -139,27 +139,42 @@ The demographic database contains the following information
 
 **Program structure**
 
-The current distribution folders are:
+The main runtime and archived development folders are:
 
 ```text
 MULTIFUTURES Program/
 ├── README.md
-├── DATA_LICENSES.md
+├── IMPLEMENTATIONS.md
 ├── pyproject.toml
 ├── launch.py                         # Starts the local browser interface
 ├── miwag/                            # Python model, CLI and interface
-├── docs/                             # Model, input and user documentation
-├── tools/                            # External-input extraction script
-└── data/                             # Prepared inputs
+├── docs/                             # Input/model guides, quick start and coverage
+├── notebooks/
+│   └── MIWAG_python.ipynb             # Active Python notebook
+├── development_archive/              # Not required for Python execution
+│   ├── README.md                     # Contents and restoration instructions
+│   ├── src/                          # Original Julia model
+│   ├── notebooks/                    # Julia notebook and Housekeeping.jl
+│   └── tests/                        # All development tests and validation runners
+├── data/                             # Runtime inputs and reference exchange files
+└── output/                           # Results, snapshots and validation evidence
 ```
 
-`data/Cleaned Data/` holds prepared demographic, economic, parameter and external
-inputs. `data/Exchange Data/` holds incoming REMES exchange data. A successful
-interface run creates `output/Interface/current/` for its results.
+See [the development archive](development_archive/README.md) for restoration
+instructions before rerunning historical validation commands.
 
-Historical validation requires Julia sources and comparison files supplied
-separately. Production Python uses Rscript for RDS loading and does not require
-Julia. Users create their own `.venv` during installation.
+`data/Cleaned Data/` holds the prepared demographic, economic, and parameter
+inputs. `data/Exchange Data/` holds incoming and outgoing REMES exchange data.
+`data/Intermediate Data/` holds calibration data and initial model seeds, while
+`data/Raw Data/` holds the retained source datasets.
+
+**Julia reference execution notes**
+
+The archived Julia notebook uses `development_archive/notebooks/Housekeeping.jl`
+and `development_archive/src/00_Main.jl`. Restore their original layout before
+using the historical execution workflow. Julia packages and R support
+through `RCall` are required for that reference workflow. Production Python uses
+Rscript only for RDS loading and does not require Julia.
 
 **Credits**
 
@@ -173,4 +188,3 @@ The MIWAG–MULTIFUTURES economic model and program were developed by:
 | [Michael Kuhn](https://iiasa.ac.at/staff/michael-kuhn) | IIASA | [kuhn@iiasa.ac.at](mailto:kuhn@iiasa.ac.at) |
 
 **IIASA:** International Institute for Applied Systems Analysis, Laxenburg, Austria.
-
