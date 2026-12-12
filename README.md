@@ -6,8 +6,9 @@ archive. The `data/` folder contains the inputs required to run the model.
 
 A local browser interface is available with `miwag serve --data data --out output`.
 Open `http://127.0.0.1:8765` to run, restore, explore and download results.
-See [data sources and licences](DATA_LICENSES.md) for data attribution and reuse terms.
-Contact the project owner about permission to redistribute the code.
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+Third-party datasets are subject to their respective terms. See [data sources and licences](DATA_LICENSES.md) for attribution and reuse conditions.
 
 **Python quick start**
 

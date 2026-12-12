@@ -31,8 +31,6 @@ legal or technical restrictions on the licensed material. No warranties are give
 year and DOI or repository URL supplied with the released dataset. Cite the
 specific version used and retain applicable upstream acknowledgements. The release citation is pending.
 
-The planned Apache 2.0 licence for the code has not been applied.
-
 ## File-to-source register
 
 Paths are relative to `data/`. Detailed schemas and derivations are in
