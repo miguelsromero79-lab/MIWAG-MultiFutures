@@ -187,7 +187,7 @@ The MIWAG–MULTIFUTURES economic model and program were developed by:
 | --- | --- | --- |
 | [Miguel Sánchez-Romero](https://iiasa.ac.at/staff/miguel-sanchez-romero) | IIASA | [sanchez@iiasa.ac.at](mailto:sanchez@iiasa.ac.at) |
 | [Ibrahim Tahri](https://iiasa.ac.at/staff/ibrahim-tahri) | IIASA | [tahri@iiasa.ac.at](mailto:tahri@iiasa.ac.at) |
-| [Kimi Vu](https://iiasa.ac.at/staff/kimi-vu) | IIASA | [vuhadieu@iiasa.ac.at](mailto:vuhadieu@iiasa.ac.at) |
+| [Ha (Kimi) Vu](https://iiasa.ac.at/staff/kimi-vu) | IIASA | [vuhadieu@iiasa.ac.at](mailto:vuhadieu@iiasa.ac.at) |
 | [Michael Kuhn](https://iiasa.ac.at/staff/michael-kuhn) | IIASA | [kuhn@iiasa.ac.at](mailto:kuhn@iiasa.ac.at) |
 
 **IIASA:** International Institute for Applied Systems Analysis, Laxenburg, Austria.
